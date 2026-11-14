@@ -250,7 +250,7 @@ p {
 
 .profile-pic {
     border-radius: 100px;
-    width: 120px;
+    width: 170px;
     height: 165px;
 }
 .submit-btn.in-all {
@@ -320,9 +320,8 @@ p {
     }
     .profile-pic {
         border-radius: 100px;
-        width: 185px;
+        width: 200px;
         height: 230px;
-        margin-left: 60px;
     }
     .my-descr {
         /* font-size: 16px; */
