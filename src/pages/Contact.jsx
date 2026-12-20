@@ -13,7 +13,7 @@ const Contact = () => {
             <Header />
             {state.succeeded && (
                 <p className="thanks">
-                    ¡Gracias por contactar! <br></br>Muy pronto recibirá una
+                    ¡Gracias por contactar! <br></br>Muy pronto recibirás una
                     respuesta.
                 </p>
             )}
