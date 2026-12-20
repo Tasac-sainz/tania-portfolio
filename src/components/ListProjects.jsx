@@ -60,7 +60,7 @@ const ListProjects = () => {
             nameproj: "Somos Familia",
             resume: "Diseño completo de web divulgativa con uso de API y enlaces a otras páginas web de interés",
             description:
-                "Web informativa realizada con Vanilla JavaScript puro, con consumo de API y enlaces a otras páginas web de interés.",
+                "Web informativa realizada con Vanilla JavaScript puro, con consumo de API y enlaces a otras páginas web de interés, con diseño responsive, apto para el uso de distintos dispositivos. Con animaciones y efectos de transición.",
             features:
                 "Formulario de contacto, buscador de razas de perros con descripciones de carácter e imágenes, generador de imágenes de gatos a través de una API.",
             techs: ["js", "css", "api", "uxui"],
