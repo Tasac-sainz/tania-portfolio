@@ -12,7 +12,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <meta
             name="description"
-            content="Desarrollo Web a medida, aplicaciones en React, WordPress y Análisis CRO en Madrid y remoto. Pide presupuesto para tu proyecto web."
+            content="Desarrollo Web a medida, aplicaciones en React, WordPress y Diagnóstico Web en Madrid y remoto. Pide presupuesto para tu proyecto."
         />
         <title>Fenix Web | Diagnóstico y desarrollo web a medida</title>
         <link rel="canonical" href="https://www.fenixwebs.com/" />
@@ -25,7 +25,7 @@
         />
         <meta
             property="og:description"
-            content="Desarrollo Web a medida, aplicaciones en React, WordPress y Análisis CRO en Madrid y remoto. Pide presupuesto para tu proyecto web."
+            content="Desarrollo Web a medida, aplicaciones en React, WordPress y Diagnóstico Web en Madrid y remoto. Pide presupuesto para tu proyecto."
         />
         <meta
             property="og:image"
@@ -47,7 +47,7 @@
         />
         <meta
             name="twitter:description"
-            content="Desarrollo Web a medida, aplicaciones en React, WordPress y Análisis CRO en Madrid y remoto. Pide presupuesto para tu proyecto web."
+            content="Desarrollo Web a medida, aplicaciones en React, WordPress y Diagnóstico Web en Madrid y remoto. Pide presupuesto para tu proyecto."
         />
         <meta
             name="twitter:image"
@@ -65,7 +65,7 @@
                 "name": "Tania Sainz",
                 "url": "https://www.fenixwebs.com/",
                 "image": "https://www.fenixwebs.com/og-image.jpg",
-                "jobTitle": "Desarrolladora Web Frontend & Especialista CRO",
+                "jobTitle": "Desarrolladora Web Frontend & Diagnóstico Web",
                 "sameAs": [
                     "https://github.com/Tasac-sainz",
                     "https://linkedin.com/in/tania-sainz-developer"
@@ -80,6 +80,25 @@
                     "addressCountry": "ES"
                 }
             }
+        </script>
+        <!-- Decodifica rutas redirigidas desde 404.html (GitHub Pages) -->
+        <script>
+            (function (l) {
+                if (l.search[1] === "/") {
+                    var decoded = l.search
+                        .slice(1)
+                        .split("&")
+                        .map(function (s) {
+                            return s.replace(/~and~/g, "&");
+                        })
+                        .join("?");
+                    window.history.replaceState(
+                        null,
+                        null,
+                        l.pathname.slice(0, -1) + decoded + l.hash,
+                    );
+                }
+            })(window.location);
         </script>
         <!-- Google tag (gtag.js) -->
         <script
