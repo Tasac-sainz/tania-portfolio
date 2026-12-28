@@ -1,5 +1,6 @@
 import "react";
 import { useForm, ValidationError } from "@formspree/react";
+import usePageMeta from "../hooks/usePageMeta";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
 import "../styles/app.css";
@@ -7,10 +8,17 @@ import "../styles/contact.css";
 
 const Contact = () => {
     const [state, handleSubmit] = useForm("xjgakqrn");
+    usePageMeta({
+        title: "Contacto y presupuesto | Fenix Web",
+        description:
+            "Cuéntame tu idea o el problema de tu web y te responderé con una propuesta clara. Servicio en Madrid y remoto.",
+        canonicalPath: "/contact",
+    });
 
     return (
         <>
             <Header />
+            <h1 className="page-heading">Contacto</h1>
             {state.succeeded && (
                 <p className="thanks">
                     ¡Gracias por contactar! <br></br>Muy pronto recibirás una

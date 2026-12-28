@@ -1,10 +1,12 @@
 import { useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import Burger from "../images/burger.png";
 import FenixV from "../images/fenix-verde.png";
 
 const Header = () => {
     const [menuOpen, setMenuOpen] = useState(false);
+    const { pathname } = useLocation();
+    const isHome = pathname === "/";
 
     const toggleMenu = () => {
         setMenuOpen(!menuOpen);
@@ -60,10 +62,21 @@ const Header = () => {
                     />
                 </a>
             </nav>
-            <h1 className="web-title">Fenix Web Solutions</h1>
-            <h2 className="web-subtitle">
-                <strong>Tu página web, sin complicaciones</strong>
-            </h2>
+            {isHome ? (
+                <>
+                    <h1 className="web-title">Fenix Web Solutions</h1>
+                    <h2 className="web-subtitle">
+                        <strong>Tu página web, sin complicaciones</strong>
+                    </h2>
+                </>
+            ) : (
+                <>
+                    <p className="web-title">Fenix Web Solutions</p>
+                    <p className="web-subtitle">
+                        <strong>Tu página web, sin complicaciones</strong>
+                    </p>
+                </>
+            )}
         </>
     );
 };
