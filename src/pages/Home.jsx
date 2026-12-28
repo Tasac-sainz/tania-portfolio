@@ -1,4 +1,5 @@
 import "react";
+import usePageMeta from "../hooks/usePageMeta";
 import Header from "../components/Header";
 import Intro from "../components/Intro";
 import Icons from "../components/Icons";
@@ -12,6 +13,12 @@ import ProgrammingImg from "../images/programming.png";
 import "../styles/app.css";
 
 const Home = () => {
+    usePageMeta({
+        title: "Fenix Web | Diagnóstico y desarrollo web a medida",
+        description:
+            "Desarrollo web a medida, WordPress y diagnóstico web en Madrid y remoto. Mejora tu web para conseguir más clientes.",
+        canonicalPath: "/",
+    });
     return (
         <>
             <Header />
