@@ -7,7 +7,7 @@ const Footer = () => {
     return (
         <div className="footer">
             <Link to="/" className="a-footer">
-                Home
+                Inicio
             </Link>
             <a href="https://github.com/Tasac-sainz" target="_blank">
                 <img

@@ -5,24 +5,30 @@ const ServicesComponent = () => {
         <>
             <div className="services-content intro_div">
                 <h2>
-                    <i>Lo que podemos hacer por tí</i>
+                    <i>Lo que podemos hacer por ti</i>
                 </h2>
                 <p className="green-text">
                     <strong>
-                        Desarrollo web a medida en React o WordPress, con diseño
-                        UX/UI optimizado para la conversión de visitas en
+                        Desarrollo web a medida en React o WordPress, centrado
+                        en la experiencia de usuario para que tu web sea
+                        atractiva, funcional y convierta las visitas en
                         clientes.
                     </strong>
                 </p>
                 <p>
-                    Diseño y desarrollo de tu web desde cero, adaptada a tus
-                    necesidades y a las de tu negocio.
+                    Fenix Web Solutions puede diagnosticar tu presencia online y
+                    descubrir qué le falta para aumentar tus clientes o llevar
+                    el diseño de tu sitio web desde cero, adaptado a tus
+                    necesidades y a las de tu negocio, creando la página
+                    perfecta que no solo sea atractiva sino también funcional y
+                    que te haga más sencillo el trabajo, con integraciones para
+                    pedir citas, solicitar información o hacer más operativo el
+                    contacto con tus clientes.
                 </p>
                 <p>
-                    Utilizamos tecnologías modernas dentro del universo tech
-                    (React, NodeJS, Express, MySQL, JavaScript Vanilla,
-                    Flexbox...) para asegurarnos de que tu web además de
-                    atractiva, tenga todas las funcionalidades que necesitas.
+                    Con las tecnologías modernas para garantizar que tu web sea
+                    rápida, segura y esté optimizada para buscadores y que así
+                    tus clientes puedan encontrarte fácilmente.
                 </p>
                 <br></br>
                 <p>
@@ -32,12 +38,16 @@ const ServicesComponent = () => {
                         </strong>
                     </p>
                     <p>
-                        No te preocupes, no te dejamos sol@. Analizamos el
-                        comportamiento de tus clientes y optimizamos tu web para
-                        que siempre esté al día y siga transformando las visitas
-                        en contactos reales: estadísticas de uso y visitas con
-                        GA4 y Clarity para analizar los mapas de calor, dead
-                        clicks, rage clicks, etc.
+                        No te preocupes, no te quedas sol@. Puedo analizar el
+                        comportamiento de tus clientes y optimizar tu página web
+                        para que siempre esté al día y siga transformando las
+                        visitas en contactos reales: estadísticas de uso y
+                        visitas con GA4 y Clarity para analizar los mapas de
+                        calor y otras métricas que me permiten mejorar la
+                        experiencia de usuario, hacer cambios y actualizaciones
+                        y resolver problemas de funcionamiento de manera que tu
+                        escaparate digital no se quede obsoleto y sea la
+                        herramienta en la que siempre puedas confiar.
                     </p>
                 </p>
             </div>

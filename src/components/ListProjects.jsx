@@ -46,9 +46,9 @@ const ListProjects = () => {
     const projects = [
         {
             nameproj: "Canine-service",
-            resume: "Auditoria CRO y rediseño web para aumentar conversiones y mejorar la experiencia de usuario",
+            resume: "Canine-Service quería saber cómo se comportaba su web y necesitaba un rediseño que la hiciera coherente con su marca y aumentar el número de contactos.",
             description:
-                "Realizada con WordPress priorizando el diseño UX/UI responsive, apto para el uso de distintos dispositivos. Auditoría de la funcionalidad y usabilidad de la web con Google Analytics y Clarity, rediseño de la estructura y optimización para el aumento de conversiones y mejora de la experiencia de usuario.",
+                "Inicié el proyecto con un diagnóstico para detectar las áreas de mejora y, en coordinación con el cliente, definimos los cambios a implementar: optimización de imágenes y vídeos, mayor velocidad de carga, modernización del diseño, rediseño de los servicios, mejora de la gestión de citas y adaptación a cualquier dispositivo. El resultado es una web más atractiva, funcional y coherente con la marca, que ha aumentado los contactos y las solicitudes de información.",
             features:
                 "Formulario de contacto, videos incrustrados, secciones de: servicios, reseñas, videos y contacto con integración en Calendly para agendamiento de citas con pop-ups, faq y páginas de aviso legal, política de cookies y política de privacidad.",
             techs: ["wp", "css", "ga", "clarity", "cro", "uxui"],
@@ -58,9 +58,9 @@ const ListProjects = () => {
         },
         {
             nameproj: "Somos Familia",
-            resume: "Diseño completo de web divulgativa con uso de API y enlaces a otras páginas web de interés",
+            resume: "El encargo consistía en crear una web informativa que permitiera conocer servicios veterinarios con filosofía de trato amable en la Sierra Norte de Madrid.",
             description:
-                "Web informativa realizada con Vanilla JavaScript puro, con consumo de API y enlaces a otras páginas web de interés, con diseño responsive, apto para el uso de distintos dispositivos. Con animaciones y efectos de transición.",
+                "Esta web informativa está realizada con herramientas profesionales de desarrollo, más estables que WordPress y  con consumo de API y enlaces a otras páginas web de interés para que los usuarios no sólo accedan a la información sobre los servicios veterinarios, sino que también disfruten navegando por la web. Su diseño responsive garantiza que sea vea genial en cualquier dispositivo.",
             features:
                 "Formulario de contacto, buscador de razas de perros con descripciones de carácter e imágenes, generador de imágenes de gatos a través de una API.",
             techs: ["js", "css", "api", "uxui"],
@@ -70,11 +70,11 @@ const ListProjects = () => {
         },
         {
             nameproj: "Beauty Coach",
-            resume: "Rediseño web y estructura de reservas para centro de estética",
+            resume: "Diseñada muchos años atrás, esta web de servicios de belleza necesitaba un rediseño y actualización de contenidos.",
             description:
-                "Web de servicios de belleza desarrollada con WordPress y diseño responsive, apto para el uso de distintos dispositivos. Con animaciones y efectos de transición.",
+                "En este caso, partimos de su web realizada en WordPress para modernizarla no sólo a nivel estéstio, sino también con nuevos contenidos y eliminando elementos obsoletos. Implementamos animaciones y efectos de transición que hacen que la web sea más atractiva.",
             features:
-                "Formulario de contacto, galería de imágenes, sección de servicios, sección de reseñas, sección de contacto con mapa, páginas de aviso legal, política de cookies y política de privacidad.",
+                "Formulario de contacto, galería de imágenes, secciones de: servicios, reseñas, contacto con mapa, páginas de aviso legal, política de cookies y política de privacidad.",
             techs: ["wp", "css", "uxui"],
             web: "https://beatrizbeautycoach.com/",
             repo: "https://github.com/Tasac-sainz",
@@ -82,9 +82,9 @@ const ListProjects = () => {
         },
         {
             nameproj: "All for You",
-            resume: "e-commerce",
+            resume: "Tu tienda online: e-commerce.",
             description:
-                "Diseño y programación de web de ecommerce desarrollada con JavaScript puro con diseño responsive, apto para el uso de distintos dispositivos.",
+                "Se trata de un modelo de e-commerce que permite a los usuarios navegar por los productos, añadirlos al carrito de compra, aumentar, disminuir y eliminar productos del carrito y hacer un subtotal del precio final. Esta web está diseñada únicamente para mostrarte que también te puedo ayudar a crear tu tienda online.",
             features:
                 "Productos de API Rest, opción de búsqueda y reset, gestión completa de carrrito de compra (añadir, aumentar, disminuir, vaciar...), suma de importe total, almacenamiento local del cliente...",
             techs: ["js", "api", "sass", "css", "uxui"],
@@ -94,9 +94,9 @@ const ListProjects = () => {
         },
         {
             nameproj: "Recetas Four for Love",
-            resume: "Base de Datos de Recetas con autenticación de usuarios",
+            resume: "Libro de Recetas familiares para llevar siempre contigo.",
             description:
-                "Diseño y programación desde cero de esta potencial plataforma web con recetas familiares en las que los usuarios pueden registrarse, añadir nuevas recetas y consultar sus propias recetas desde cualquier lugar del mundo. Desarrollada con React y NodeJS.",
+                "La idea de este proyecto es crear un libro de recetas familiares que pueda consultarse desde cualquier dispositivo y que permita añadir nuevas recetas y consultar las ya existentes. Desarrollada con React y NodeJS, permite a los usuarios registrarse e iniciar sesión para poder añadir sus propias recetas y consultar las de otros miembros de la familia.",
             features:
                 "Registro e inicio de sesión, creacción y consulta de recetas, almacenamiento local de usuario.",
             techs: ["react", "node", "postman", "mysql", "css", "uxui"],
@@ -106,7 +106,7 @@ const ListProjects = () => {
         },
         {
             nameproj: "Blog Techtronic",
-            resume: "Proyecto Full Stack de Blog Tecnológico",
+            resume: "Proyecto Full Stack de Blog Tecnológico.",
             description:
                 "Web de blog tecnológico desarrollada con React y NodeJS; a través de una Base de Datos MySQL, se sirven las noticias de la Base de Datos al frontend y cuenta con un widget de clima que gracias a un servicio API, ofrece la temperatura y clima en la ubicación actual además de permitir la búsqueda del clima en cualquier ciudad del mundo.",
             features:
@@ -127,9 +127,9 @@ const ListProjects = () => {
         },
         {
             nameproj: "Cool Projects",
-            resume: "Base de Datos de Proyectos Tecnológicos",
+            resume: "Base de Datos de Proyectos Tecnológicos.",
             description:
-                "Proyecto Full Stack para publicar proyectos de desarrollo web y darles visibilidad añadiendo imágenes, tecnologías, descripción y datos de autoría, desarrollada con React y NodeJS, despliegue con Render.com",
+                "La idea de esta plataforma nace de la necesidad de visibilizar a las desarrolladoras web del futuro con sus mejores proyectos y que puedan ser consultados por cualquier persona interesada en el desarrollo web. Desarrollada con React y NodeJS, permite a las usuarias registrarse e iniciar sesión para poder publicar sus proyectos y consultar los de otras desarrolladoras.",
             features:
                 "Publicación de proyecto, consulta de listado de proyectos, vista de detalle con enlaces a la demo del proyecto y al perfil de GitHub de su autor/a.",
             techs: ["react", "node", "postman", "mysql", "css", "uxui"],
@@ -139,9 +139,9 @@ const ListProjects = () => {
         },
         {
             nameproj: "Buscador de Harry Potter",
-            resume: "API Rest de búsqueda de personajes y página de detalle",
+            resume: "API Rest de búsqueda de personajes y página de detalle.",
             description:
-                "Este proyecto se orienta a la búsqueda de personajes de Harry Potter y visualización de cada persona en detalle a través de una API Rest. Desarrollada con React.",
+                "Se trata de una práctica divertida y curiosa para buscar personajes de Harry Potter y visualizar su información en detalle, utiliando la información disponible en la API de Harry Potter.",
             features:
                 "Listado de personajes, búsqueda por tres posibles filtros: nombre, casa y género, limpieza de filtros y página de detalle de cada personaje.",
             techs: ["react", "api", "css"],

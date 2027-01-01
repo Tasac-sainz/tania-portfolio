@@ -27,12 +27,12 @@ const AboutComponent = () => {
                         </strong>
                     </p>
                     <p>
-                        No sólo programamos tu web: también entendemos cómo
-                        piensa tu cliente ideal. <br></br>
-                        Con más de 15 años de experiencia en psicología,
-                        aplicamos principios de comportamiento y diseño UX para
-                        que las visitas que entran a tu web no se vayan sin
-                        contactarte.
+                        No solo programo tu web: también entiendo cómo piensa tu
+                        cliente ideal. <br></br>
+                        Con más de 15 años de experiencia en psicología, aplico
+                        principios de comportamiento y diseño UX (amigable con
+                        el usuario) para que las visitas que entran a tu web no
+                        se vayan sin contactarte.
                     </p>
                     <p>
                         Visita los {""}
